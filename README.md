@@ -1,6 +1,6 @@
 # 🏭 Mini-MES OEE - Smart Manufacturing System
 
-![CI Pipeline](https://github.com/SEU_USUARIO/mini-mes-oee/actions/workflows/ci.yml/badge.svg)
+![CI Pipeline](https://github.com/Alisson-aguiar/mini-mes-oee/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
