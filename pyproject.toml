@@ -17,6 +17,7 @@ dependencies = [
     "numpy>=1.26.0",
     "scikit-learn>=1.5.0",
     "python-multipart>=0.0.34",
+    "psycopg[binary]>=3.3.10",
 ]
 
 [dependency-groups]
